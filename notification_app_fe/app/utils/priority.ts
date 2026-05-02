@@ -19,13 +19,13 @@ export function comparePriority(a: Notification, b: Notification): number {
     const weightB = TYPE_WEIGHTS[b.Type] || 0;
 
     if (weightA !== weightB) {
-        return weightB - weightA; 
+        return weightB - weightA;
     }
 
     const timeA = new Date(a.Timestamp).getTime();
     const timeB = new Date(b.Timestamp).getTime();
-    
-    return timeB - timeA; // Newer time first
+
+    return timeB - timeA;
 }
 
 

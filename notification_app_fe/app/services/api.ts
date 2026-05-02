@@ -11,7 +11,7 @@ export async function fetchNotifications(limit?: number, page?: number, type?: s
     if (limit) params.append("limit", limit.toString());
     if (page) params.append("page", page.toString());
     if (type && type !== "All") params.append("notification_type", type);
-    
+
     const queryString = params.toString() ? `?${params.toString()}` : "";
     const url = `${API_URL}${queryString}`;
 

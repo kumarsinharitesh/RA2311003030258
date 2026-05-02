@@ -30,3 +30,5 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: "Failed to fetch notifications" }, { status: 500 });
   }
 }
+
+// Here the notification data is fetch from the api you provided

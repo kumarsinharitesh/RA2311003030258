@@ -1,5 +1,4 @@
 "use client";
-
 import { useEffect, useState } from "react";
 import { Container, Typography, Box, CircularProgress, MenuItem, Select, FormControl, InputLabel, Button } from "@mui/material";
 import NotificationCard from "../components/NotificationCard";
@@ -30,7 +29,7 @@ export default function Notifications() {
   const handleTypeChange = (event: any) => {
     const newType = event.target.value as string;
     setType(newType);
-    setPage(1); // Reset page on filter change
+    setPage(1); 
     Log("frontend", "info", "component", `User filtered notifications by ${newType}`);
   };
 

@@ -1,5 +1,4 @@
 "use client";
-
 import { Card, CardContent, Typography, Box, Chip, Avatar } from "@mui/material";
 import WorkIcon from "@mui/icons-material/Work";
 import EmojiEventsIcon from "@mui/icons-material/EmojiEvents";

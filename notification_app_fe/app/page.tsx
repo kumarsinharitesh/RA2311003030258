@@ -20,7 +20,7 @@ export default function LandingPage() {
 
   return (
     <Box sx={{ minHeight: "100vh", display: "flex", flexDirection: "column", bgcolor: "#f8fafc" }}>
-      {/* Hero Section */}
+      
       <Box
         sx={{
           background: "linear-gradient(135deg, #0f766e 0%, #0369a1 100%)",
@@ -82,7 +82,7 @@ export default function LandingPage() {
         </Container>
       </Box>
 
-      {/* Features Section */}
+      
       <Container maxWidth="lg" sx={{ py: { xs: 8, md: 12 }, flexGrow: 1 }}>
         <Typography
           variant="h3"
@@ -98,7 +98,6 @@ export default function LandingPage() {
             gap: 4,
           }}
         >
-          {/* Feature 1 */}
           <Card
             elevation={0}
             sx={{
@@ -134,7 +133,7 @@ export default function LandingPage() {
             </CardContent>
           </Card>
 
-          {/* Feature 2 */}
+
           <Card
             elevation={0}
             sx={{
@@ -170,7 +169,6 @@ export default function LandingPage() {
             </CardContent>
           </Card>
 
-          {/* Feature 3 */}
           <Card
             elevation={0}
             sx={{
@@ -208,7 +206,6 @@ export default function LandingPage() {
         </Box>
       </Container>
 
-      {/* Footer */}
       <Box sx={{ bgcolor: "#0f172a", color: "white", py: 4, textAlign: "center" }}>
         <Typography variant="body2" sx={{ opacity: 0.7 }}>
           &copy; {new Date().getFullYear()} Campus Hiring Evax. All rights reserved.

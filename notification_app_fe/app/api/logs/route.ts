@@ -26,3 +26,5 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Failed to send log" }, { status: 500 });
   }
 }
+
+// Here i am fetching api routes for the logs

@@ -1,7 +1,5 @@
 "use client";
-
 import { useState, useEffect } from "react";
-
 export function useReadNotifications() {
   const [readIds, setReadIds] = useState<Set<string>>(new Set());
 

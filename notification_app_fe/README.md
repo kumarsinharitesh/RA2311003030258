@@ -1,28 +1,18 @@
 # Campus Hiring Evax
 
-A high-performance, real-time notification system built for **Campus Hiring Evax**. This platform provides intelligent priority sorting and real-time updates for Placements, Results, and Events.
+A high-performance, real-time notification system built for Campus Hiring Evax. This platform provides intelligent priority sorting and real-time updates for Placements, Results, and Events.
 
-## 📸 Deliverables & Media
+# Deliverables & Media
 
-> **Developer Note:**
+> Note:-
 > Replace the placeholder links below with your actual Loom/YouTube video link and local paths to your screenshots before submitting your project.
 
-### Video Demonstration
-[Watch the platform walkthrough here (Replace with your video link)](#)
+ Video Demonstration
+https://drive.google.com/file/d/1Yu2n2fyQ-f5L1hD51JI7PYxyKFE9HwUd/view?usp=sharing
 
-### Screenshots
-*Place your screenshots in the `public/` directory (e.g., `public/landing-page.png`) and reference them here.*
+# Screenshots
+screenshots are present in the `public/` directory- `public/screenshots.png 
 
-1. **Medical Landing Page**
-   ![Landing Page](./public/landing-page-placeholder.png)
-
-2. **Notifications Feed & Filtering**
-   ![Notifications Feed](./public/feed-placeholder.png)
-
-3. **Priority Inbox**
-   ![Priority Inbox](./public/priority-placeholder.png)
-
----
 
 ## Getting Started
 
@@ -33,5 +23,4 @@ npm run dev
 # or
 yarn dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+just the Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.

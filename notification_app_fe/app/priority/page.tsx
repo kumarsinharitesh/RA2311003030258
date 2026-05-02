@@ -18,7 +18,6 @@ export default function PriorityInbox() {
     Log("frontend", "info", "page", "User visited Priority Inbox page");
     const loadPriorityData = async () => {
       setLoading(true);
-      // Fetch notifications. API limits to max 10 per request.
       const data = await fetchNotifications(10, 1);
       
       const topData = getTopPriorityNotifications(data, topN);

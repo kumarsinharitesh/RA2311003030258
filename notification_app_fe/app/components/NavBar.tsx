@@ -1,5 +1,4 @@
 "use client";
-
 import { AppBar, Toolbar, Typography, Button, Box } from "@mui/material";
 import NotificationsActiveIcon from "@mui/icons-material/NotificationsActive";
 import InboxIcon from "@mui/icons-material/Inbox";

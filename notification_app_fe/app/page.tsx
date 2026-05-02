@@ -20,7 +20,7 @@ export default function LandingPage() {
 
   return (
     <Box sx={{ minHeight: "100vh", display: "flex", flexDirection: "column", bgcolor: "#f8fafc" }}>
-      
+
       <Box
         sx={{
           background: "linear-gradient(135deg, #0f766e 0%, #0369a1 100%)",
@@ -82,7 +82,7 @@ export default function LandingPage() {
         </Container>
       </Box>
 
-      
+
       <Container maxWidth="lg" sx={{ py: { xs: 8, md: 12 }, flexGrow: 1 }}>
         <Typography
           variant="h3"
